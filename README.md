@@ -4,7 +4,7 @@ A Claude plugin marketplace for **Robot Framework** test automation.
 
 | Plugin | Description |
 |---|---|
-| [robotframework-claude](plugins/robotframework-claude) | Create, run and analyse Robot Framework tests with the Browser Library (Playwright) in a layered project structure (Suites, PageObjects, high/medium/low Keywords, Data). |
+| [robotframework-browser-kit](plugins/robotframework-browser-kit) | Create, run and analyse Robot Framework tests with the Browser Library (Playwright) in a layered project structure (Suites, PageObjects, high/medium/low Keywords, Data). |
 
 ## Install
 
@@ -12,13 +12,13 @@ A Claude plugin marketplace for **Robot Framework** test automation.
 
 1. Open **Customize → Plugins**.
 2. Choose **Add marketplace** and enter `VictorHOliveira/rfm-claude`.
-3. Install **robotframework-claude**.
+3. Install **robotframework-browser-kit**.
 
 ### Claude Code
 
 ```
 claude plugin marketplace add VictorHOliveira/rfm-claude
-claude plugin install robotframework-claude@rfm-claude
+claude plugin install robotframework-browser-kit@rfm-claude
 ```
 
 ### Local prerequisites
@@ -30,11 +30,11 @@ pip install robotframework robotframework-browser robotframework-requests robotf
 rfbrowser init
 ```
 
-See the [plugin README](plugins/robotframework-claude/README.md) for details.
+See the [plugin README](plugins/robotframework-browser-kit/README.md) for details.
 
 ## Updating
 
-New versions are published by bumping `version` in `plugins/robotframework-claude/.claude-plugin/plugin.json` (and in `.claude-plugin/marketplace.json`) and pushing to `main`.
+New versions are published by bumping `version` in `plugins/robotframework-browser-kit/.claude-plugin/plugin.json` (and in `.claude-plugin/marketplace.json`) and pushing to `main`.
 
 ## License
 

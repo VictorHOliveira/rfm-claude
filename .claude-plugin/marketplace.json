@@ -6,20 +6,26 @@
   },
   "metadata": {
     "description": "Robot Framework plugins for Claude: create, run and analyse Browser Library (Playwright) tests.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
-      "name": "robotframework-claude",
-      "source": "./plugins/robotframework-claude",
+      "name": "robotframework-browser-kit",
+      "source": "./plugins/robotframework-browser-kit",
       "description": "Create, run and analyse Robot Framework tests with the Browser Library (Playwright) in a layered project structure.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Victor H. Oliveira"
       },
       "homepage": "https://github.com/VictorHOliveira/rfm-claude",
       "license": "MIT",
-      "keywords": ["robotframework", "browser-library", "playwright", "test-automation", "qa"],
+      "keywords": [
+        "robotframework",
+        "browser-library",
+        "playwright",
+        "test-automation",
+        "qa"
+      ],
       "category": "testing"
     }
   ]
