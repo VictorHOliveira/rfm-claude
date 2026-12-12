@@ -2,6 +2,16 @@
 
 Gives Claude the tools and conventions to create, run and analyse [Robot Framework](https://robotframework.org/) tests with the **[Browser Library](https://robotframework-browser.org/)** (Playwright), using a layered project structure inspired by [EstudoDeCaso](https://github.com/VictorHOliveira/EstudoDeCaso).
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install robotframework-claude --marketplace VictorHOliveira/rfm-claude
+```
+
+In the Claude app: **Customize → Plugins → Add marketplace**, enter `VictorHOliveira/rfm-claude`, then install **robotframework-claude**.
+
 ## What's included
 
 | Component | Purpose |
