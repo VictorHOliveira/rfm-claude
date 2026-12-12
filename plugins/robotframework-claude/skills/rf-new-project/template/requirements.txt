@@ -1,0 +1,5 @@
+robotframework>=7.0
+robotframework-browser
+robotframework-requests
+robotframework-faker
+rf-mcp

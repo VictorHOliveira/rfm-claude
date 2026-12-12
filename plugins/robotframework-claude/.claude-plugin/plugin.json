@@ -1,0 +1,13 @@
+{
+  "name": "robotframework-claude",
+  "version": "1.0.0",
+  "description": "Create, run and analyse Robot Framework tests with the Browser Library (Playwright), following a layered project structure: Suites, PageObjects, high/medium/low Keywords and Data.",
+  "author": {
+    "name": "Victor H. Oliveira",
+    "url": "https://github.com/VictorHOliveira"
+  },
+  "homepage": "https://github.com/VictorHOliveira/rfm-claude",
+  "repository": "https://github.com/VictorHOliveira/rfm-claude",
+  "license": "MIT",
+  "keywords": ["robotframework", "robot-framework", "browser-library", "playwright", "test-automation", "qa", "e2e-testing"]
+}
